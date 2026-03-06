@@ -1,0 +1,22 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notification.Dominio", "src\Notification.Dominio\Notification.Dominio.csproj", "{11111111-AAAA-1111-AAAA-111111111111}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notification.Aplicacao", "src\Notification.Aplicacao\Notification.Aplicacao.csproj", "{22222222-BBBB-2222-BBBB-222222222222}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notification.Infraestrutura", "src\Notification.Infraestrutura\Notification.Infraestrutura.csproj", "{33333333-CCCC-3333-CCCC-333333333333}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notification.Api", "src\Notification.Api\Notification.Api.csproj", "{44444444-DDDD-4444-DDDD-444444444444}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notification.Worker", "src\Notification.Worker\Notification.Worker.csproj", "{55555555-EEEE-5555-EEEE-555555555555}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Notification.Testes", "tests\Notification.Testes\Notification.Testes.csproj", "{66666666-FFFF-6666-FFFF-666666666666}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+EndGlobal
